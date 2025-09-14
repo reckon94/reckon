@@ -1,0 +1,11 @@
+{
+    "cols": [
+          {"id":"","label":"Topping","pattern":"","type":"string"},
+          {"id":"","label":"Slices","pattern":"","type":"number"}
+        ],
+    "rows": [
+          {"c":[{"v":"T-Claims","f":null},{"v":3,"f":null}]},
+          {"c":[{"v":"A-Claims","f":null},{"v":1,"f":null}]},
+          {"c":[{"v":"R-Claims","f":null},{"v":2,"f":null}]}
+        ]
+  }
